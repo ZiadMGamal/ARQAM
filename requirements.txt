@@ -1,0 +1,17 @@
+# ARQAM - pin exact versions with `pip freeze > requirements.txt` after the first good install
+torch
+torchvision
+opencv-python
+numpy
+pandas
+matplotlib
+scikit-learn
+tqdm
+torchinfo
+Pillow
+streamlit
+PyOpenGL
+pyarrow          # read MADBase parquet files
+# optional - pick one way to download MADBase
+datasets         # HuggingFace: MagedSaeed/MADBase
+kaggle           # Kaggle: mloey1/ahdd1
