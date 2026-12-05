@@ -1,0 +1,6 @@
+case,images,zeros,count_accuracy,zero_count_accuracy,under_split,over_split,ms_per_image
+clean,200,86,0.95,0.945,0,10,1.23
+touching,200,84,0.58,0.614,76,8,1.25
+noise,200,86,0.935,0.918,0,13,1.3
+tilt,200,84,0.96,0.971,0,8,1.34
+blur,200,88,0.985,0.986,1,2,1.25
